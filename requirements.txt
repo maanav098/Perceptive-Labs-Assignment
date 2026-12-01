@@ -1,0 +1,18 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# PDF reading (LLM ko dene ke liye text nikalna)
+pymupdf
+
+# Data validation / structured output
+pydantic
+pydantic-settings
+python-dotenv
+
+# LLM provider
+groq
+
+# Testing
+pytest

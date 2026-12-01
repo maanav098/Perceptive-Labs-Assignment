@@ -18,3 +18,6 @@ app.include_router(extract_router)
 def health_check() -> dict[str, str]:
     """Simple health-check endpoint."""
     return {"status": "ok"}
+
+from app.routes import llm_routes
+app.include_router(llm_routes.router)

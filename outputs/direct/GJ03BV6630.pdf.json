@@ -1,0 +1,69 @@
+{
+  "method": "direct",
+  "filename": "GJ03BV6630.pdf",
+  "text_source": "text_layer",
+  "data": {
+    "invoice_number": "NV1125011666",
+    "invoice_date": "2025-08-05",
+    "order_number": null,
+    "order_date": "2025-08-05",
+    "payment_terms": null,
+    "vehicle_number": "GJ03BV6630",
+    "eway_bill_number": "681948626307",
+    "irn": null,
+    "seller": {
+      "name": "AGARWAL COAL CORPORATION PVT. LTD..",
+      "address": null,
+      "gstin": "24AARCS6957L1ZG",
+      "pan": "AARCS6957L",
+      "state": "Gujarat",
+      "state_code": "24"
+    },
+    "billed_to": {
+      "name": "21138f58992476c6123 Buyer' Order No Other References",
+      "address": null,
+      "gstin": "24AACCA8468K1ZD",
+      "pan": "AACCA8468K",
+      "state": "Gujarat",
+      "state_code": "24"
+    },
+    "shipped_to": {
+      "name": null,
+      "address": null,
+      "gstin": null,
+      "pan": null,
+      "state": null,
+      "state_code": null
+    },
+    "line_items": [
+      {
+        "serial_no": 1,
+        "description": "Imported Coal",
+        "hsn_code": "270119",
+        "quantity": 43.51,
+        "unit": "MT",
+        "rate": 5640.0,
+        "amount": 245396.4
+      }
+    ],
+    "tax": {
+      "taxable_value": 245396.4,
+      "cgst_rate": 2.5,
+      "cgst_amount": 6134.91,
+      "sgst_rate": 2.5,
+      "sgst_amount": 6134.91,
+      "igst_rate": null,
+      "igst_amount": null,
+      "cess_rate": null,
+      "cess_amount": 17404.0,
+      "tcs_rate": 1.0,
+      "tcs_amount": 2750.7,
+      "total_gst": 12269.82,
+      "round_off": null
+    },
+    "total_amount": 277820.92,
+    "amount_in_words": null
+  },
+  "warnings": [],
+  "processing_time_ms": 41
+}

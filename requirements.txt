@@ -3,8 +3,14 @@ fastapi
 uvicorn[standard]
 python-multipart
 
-# PDF reading (LLM ko dene ke liye text nikalna)
+# PDF reading & OCR fallback
 pymupdf
+rapidocr-onnxruntime
+opencv-python-headless
+numpy
+rapidfuzz
+python-dateutil
+pillow
 
 # Data validation / structured output
 pydantic

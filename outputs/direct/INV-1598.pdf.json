@@ -1,0 +1,69 @@
+{
+  "method": "direct",
+  "filename": "INV-1598.pdf",
+  "text_source": "text_layer",
+  "data": {
+    "invoice_number": "TESNAV0052501598",
+    "invoice_date": "2025-12-04",
+    "order_number": null,
+    "order_date": "2025-11-30",
+    "payment_terms": null,
+    "vehicle_number": "GJ18AZ3763",
+    "eway_bill_number": "642015652294",
+    "irn": "a93862a960a76d4d628503c3333295a6736608d64b17b9142e19a3cb1fe16c30",
+    "seller": {
+      "name": "TARANJOT ENERGY SOLUTIONS PRIVATE LIMITED",
+      "address": null,
+      "gstin": "24AAHCT7415L1Z2",
+      "pan": "AAHCT7415L",
+      "state": "Gujarat",
+      "state_code": "24"
+    },
+    "billed_to": {
+      "name": "SANMATI COAL & COKES PRIVATE LIMITED",
+      "address": null,
+      "gstin": "24AARCS6957L1ZG",
+      "pan": "AARCS6957L",
+      "state": "Gujarat",
+      "state_code": "24"
+    },
+    "shipped_to": {
+      "name": null,
+      "address": null,
+      "gstin": null,
+      "pan": null,
+      "state": null,
+      "state_code": null
+    },
+    "line_items": [
+      {
+        "serial_no": 1,
+        "description": "Steam (Non Coking) Coal (00mm-50mm)",
+        "hsn_code": "27011920",
+        "quantity": 42.02,
+        "unit": null,
+        "rate": 5625.0,
+        "amount": 236363.0
+      }
+    ],
+    "tax": {
+      "taxable_value": 236363.0,
+      "cgst_rate": 9.0,
+      "cgst_amount": 21273.0,
+      "sgst_rate": 9.0,
+      "sgst_amount": 21273.0,
+      "igst_rate": 0.0,
+      "igst_amount": 0.0,
+      "cess_rate": null,
+      "cess_amount": 0.0,
+      "tcs_rate": 1.0,
+      "tcs_amount": 2789.0,
+      "total_gst": 42546.0,
+      "round_off": null
+    },
+    "total_amount": 281698.0,
+    "amount_in_words": "Rupees Two Lakh Eighty One Thousand Six Hundred Ninety Eight Only"
+  },
+  "warnings": [],
+  "processing_time_ms": 74
+}

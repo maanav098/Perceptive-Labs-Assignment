@@ -1,0 +1,69 @@
+{
+  "method": "direct",
+  "filename": "SalesBill_GT_5776.PDF",
+  "text_source": "text_layer",
+  "data": {
+    "invoice_number": "GT/5776",
+    "invoice_date": "2025-08-13",
+    "order_number": null,
+    "order_date": null,
+    "payment_terms": null,
+    "vehicle_number": "GJ12BV1475",
+    "eway_bill_number": "671952879754",
+    "irn": null,
+    "seller": {
+      "name": "ANGEL RESOURCES PRIVATE LIMITED",
+      "address": null,
+      "gstin": "24ABBCA6392E1ZU",
+      "pan": "ABBCA6392E",
+      "state": "Gujarat",
+      "state_code": "24"
+    },
+    "billed_to": {
+      "name": "Sanmati Coal & Cokes Private Limited",
+      "address": null,
+      "gstin": "24AARCS6957L1ZG",
+      "pan": "AARCS6957L",
+      "state": "Gujarat",
+      "state_code": "24"
+    },
+    "shipped_to": {
+      "name": null,
+      "address": null,
+      "gstin": null,
+      "pan": null,
+      "state": null,
+      "state_code": null
+    },
+    "line_items": [
+      {
+        "serial_no": 1,
+        "description": "Coal",
+        "hsn_code": "27011920",
+        "quantity": 43.77,
+        "unit": null,
+        "rate": 4375.0,
+        "amount": 191493.75
+      }
+    ],
+    "tax": {
+      "taxable_value": 191493.75,
+      "cgst_rate": 2.5,
+      "cgst_amount": 4787.34,
+      "sgst_rate": 2.5,
+      "sgst_amount": 4787.34,
+      "igst_rate": null,
+      "igst_amount": null,
+      "cess_rate": null,
+      "cess_amount": 17508.0,
+      "tcs_rate": null,
+      "tcs_amount": 2185.76,
+      "total_gst": 9574.68,
+      "round_off": -0.19
+    },
+    "total_amount": 220762.0,
+    "amount_in_words": null
+  },
+  "warnings": [],
+  "processing_time_ms": 19
+}

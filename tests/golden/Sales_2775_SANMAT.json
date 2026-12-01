@@ -1,0 +1,23 @@
+{
+  "invoice_number": "2775",
+  "invoice_date": "2025-06-01",
+  "vehicle_number": "GJ03BZ6663",
+  "seller_name": "HONESTFALCON RESOURCES PVT LTD (JAMNAGAR)",
+  "seller_gstin": "24AAGCH8484E1ZF",
+  "billed_to_gstin": "24AARCS6957L1ZG",
+  "item_description_contains": "Coal (Indonesia)",
+  "item_hsn": "27011920",
+  "item_qty": 44.8,
+  "item_unit": "MTS",
+  "item_rate": 4500.0,
+  "item_amount": 201600.0,
+  "taxable_value": 201600.0,
+  "cgst_rate": 2.5,
+  "cgst_amount": 5040.0,
+  "sgst_rate": 2.5,
+  "sgst_amount": 5040.0,
+  "cess_rate": "400/MT",
+  "cess_amount": 17920.0,
+  "tcs_amount": 2296.0,
+  "total_amount": 231896.0
+}

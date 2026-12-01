@@ -1,0 +1,22 @@
+{
+  "invoice_number": "GT/12399",
+  "invoice_date": "2025-12-01",
+  "vehicle_number": "GJ02ZZ7981",
+  "seller_name": "ANGEL RESOURCES PRIVATE LIMITED",
+  "seller_gstin": "24ABBCA6392E1ZU",
+  "billed_to_name": "Sanmati Coal & Cokes Private Limited",
+  "billed_to_gstin": "24AARCS6957L1ZG",
+  "item_description_contains": "Coal",
+  "item_hsn": "27011920",
+  "item_qty": 41.34,
+  "item_rate": 4575.0,
+  "item_amount": 189130.5,
+  "taxable_value": 189130.5,
+  "cgst_rate": 9.0,
+  "cgst_amount": 17021.75,
+  "sgst_rate": 9.0,
+  "sgst_amount": 17021.75,
+  "tcs_amount": 2231.74,
+  "round_off": 0.26,
+  "total_amount": 225406.0
+}

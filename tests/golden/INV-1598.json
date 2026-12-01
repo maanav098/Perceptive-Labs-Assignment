@@ -1,0 +1,22 @@
+{
+  "invoice_number": "TESNAV0052501598",
+  "invoice_date": "2025-12-04",
+  "vehicle_number": "GJ18AZ3763",
+  "seller_name": "TARANJOT ENERGY SOLUTIONS PRIVATE LIMITED",
+  "seller_gstin": "24AAHCT7415L1Z2",
+  "billed_to_gstin": "24AARCS6957L1ZG",
+  "item_description_contains": "Steam (Non Coking) Coal",
+  "item_hsn": "27011920",
+  "item_qty": 42.02,
+  "item_rate": 5625.0,
+  "item_amount": 236363.0,
+  "taxable_value": 236363.0,
+  "cgst_rate": 9.0,
+  "cgst_amount": 21273.0,
+  "sgst_rate": 9.0,
+  "sgst_amount": 21273.0,
+  "igst_amount": 0.0,
+  "tcs_rate": 1.0,
+  "tcs_amount": 2789.0,
+  "total_amount": 281698.0
+}
